@@ -1,0 +1,22 @@
+<div class="page-container">
+    <h1 class="page-title">
+        <span class="material-icons">search</span> Get Original URL
+    </h1>
+
+    <div class="card">
+        <label for="shortUrl">Enter Short URL</label>
+
+        <input id="shortUrl" type="text" placeholder="shortify/AbC123 or AbC123" [(ngModel)]="shortUrl" />
+
+        <button (click)="getOriginalUrl()">
+      Get Original URL
+    </button>
+    </div>
+
+    <div class="card result" *ngIf="showResult">
+        <p class="success-text">Original URL</p>
+        <a [href]="originalUrl" target="_blank">
+      {{ originalUrl }}
+    </a>
+    </div>
+</div>

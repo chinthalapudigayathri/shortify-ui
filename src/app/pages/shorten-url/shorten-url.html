@@ -1,0 +1,30 @@
+<div class="page-container">
+    <h1 class="page-title">
+        <span class="material-icons">link</span> Shorten URL
+    </h1>
+
+    <!-- Step 1: Enter URL -->
+    <div class="card">
+        <label>Enter Long URL</label>
+        <input type="text" placeholder="https://example.com/very/long/url" [(ngModel)]="longUrl" />
+
+        <button (click)="verifyUrl()">Verify</button>
+    </div>
+
+    <!-- Step 2: Captcha -->
+    <div class="card" *ngIf="showCaptcha">
+        <p class="captcha-text">
+            Enter Captcha: <strong>{{ captcha }}</strong>
+        </p>
+
+        <input type="text" placeholder="Enter captcha" [(ngModel)]="captchaInput" />
+
+        <button (click)="generateShortUrl()">Generate Short URL</button>
+    </div>
+
+    <!-- Step 3: Result -->
+    <div class="card result" *ngIf="showResult">
+        <p>Short URL generated 🎉</p>
+        <a [href]="shortUrl" target="_blank">{{ shortUrl }}</a>
+    </div>
+</div>

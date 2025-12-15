@@ -1,0 +1,53 @@
+.title {
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.title-icon {
+    vertical-align: middle;
+    margin-left: 8px;
+    color: #ff6f00;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    width: 360px;
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid #ddd;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #1a73e8;
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+
+.card-icon {
+    font-size: 32px;
+    color: #1a73e8;
+}

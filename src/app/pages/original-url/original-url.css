@@ -1,0 +1,99 @@
+/* Page layout */
+
+.page-container {
+    min-height: 100vh;
+    background: #f5f7fb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+
+/* Title */
+
+.page-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Card */
+
+.card {
+    background: #ffffff;
+    width: 420px;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+
+/* Label */
+
+.card label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+
+/* Input */
+
+.card input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    margin-bottom: 18px;
+}
+
+.card input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+
+/* Button */
+
+.card button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #1e4ed8;
+}
+
+
+/* Result card */
+
+.result {
+    text-align: center;
+}
+
+.success-text {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.result a {
+    color: #2563eb;
+    font-weight: 500;
+    word-break: break-all;
+}
